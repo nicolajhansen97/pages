@@ -12,6 +12,7 @@
             margin: 0 auto;
             padding: 20px;
             color: #333;
+            background: #fff;
         }
         h1 {
             color: #667eea;
@@ -22,10 +23,22 @@
             color: #764ba2;
             margin-top: 30px;
         }
+        h3 {
+            margin-top: 20px;
+        }
+        a {
+            color: #5a67d8;
+        }
         .last-updated {
             color: #666;
             font-style: italic;
             margin-bottom: 30px;
+        }
+        .summary {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 12px 18px;
+            border-radius: 6px;
         }
         .contact {
             background: #f5f7fa;
@@ -36,98 +49,761 @@
         ul {
             line-height: 1.8;
         }
+        .lang-switch {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: flex-end;
+            margin-bottom: 10px;
+        }
+        .lang-switch button {
+            font: inherit;
+            font-size: 14px;
+            padding: 6px 12px;
+            border: 1px solid #c3cbe8;
+            border-radius: 20px;
+            background: #fff;
+            color: #4a5578;
+            cursor: pointer;
+        }
+        .lang-switch button[aria-pressed="true"] {
+            background: #667eea;
+            border-color: #667eea;
+            color: #fff;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 14px;
+        }
     </style>
 </head>
 <body>
-    <h1>Privacy Policy for Freezely</h1>
-    <p class="last-updated">Last Updated: February 16, 2026</p>
+    <nav class="lang-switch" aria-label="Language">
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="da">Dansk</button>
+        <button type="button" data-lang="de">Deutsch</button>
+        <button type="button" data-lang="fr">Français</button>
+        <button type="button" data-lang="es">Español</button>
+    </nav>
 
-    <h2>Introduction</h2>
-    <p>Welcome to Freezely. This Privacy Policy explains how we collect, use, and protect your information when you use our freezer inventory tracking app. We are committed to protecting your privacy and ensuring you have a positive experience with our app.</p>
+    <!-- ============================ ENGLISH ============================ -->
+    <article lang="en" data-lang="en">
+        <h1>Privacy Policy for Freezely</h1>
+        <p class="last-updated">Last updated: December 1, 2026</p>
 
-    <h2>Information We Collect</h2>
+        <h2>Introduction</h2>
+        <p>Freezely is an app for keeping track of what is in your freezer and fridge, planning meals and managing your shopping list. Freezely is made by an independent developer, who is the data controller for the personal data described in this policy. This policy explains what we collect, why, who helps us process it, and the rights you have.</p>
 
-    <h3>Personal Information</h3>
-    <ul>
-        <li><strong>Email Address:</strong> Used for account creation, authentication, and household invitations</li>
-        <li><strong>User ID:</strong> Automatically generated unique identifier for your account</li>
-    </ul>
+        <div class="summary">
+            <p><strong>In short:</strong></p>
+            <ul>
+                <li>We only collect what is needed to run the app.</li>
+                <li>We do not show ads, track you across other apps or websites, or sell your data.</li>
+                <li>You can ask us to see, export or delete your data at any time.</li>
+            </ul>
+        </div>
 
-    <h3>User Content</h3>
-    <ul>
-        <li><strong>Freezer Inventory Data:</strong> Item names, quantities, expiry dates, compartment locations, package numbers, and notes</li>
-        <li><strong>Household Information:</strong> Household names and member associations</li>
-        <li><strong>Activity History:</strong> Logs of items added, updated, or removed</li>
-    </ul>
+        <h2>Information We Collect</h2>
 
-    <h2>How We Use Your Information</h2>
-    <p>We use the collected information solely for the following purposes:</p>
-    <ul>
-        <li><strong>App Functionality:</strong> To provide core features like storing your freezer inventory, managing households, and tracking activity</li>
-        <li><strong>Authentication:</strong> To verify your identity and secure your account</li>
-        <li><strong>Collaboration:</strong> To enable household sharing features with family members</li>
-        <li><strong>Data Synchronization:</strong> To sync your data across multiple devices</li>
-    </ul>
+        <h3>Account information</h3>
+        <ul>
+            <li><strong>Email address:</strong> used to create your account, sign in, reset your password and receive household invitations.</li>
+            <li><strong>Password:</strong> stored only in hashed form by our authentication provider. We cannot see it.</li>
+            <li><strong>User ID:</strong> a random identifier that is created automatically for your account.</li>
+        </ul>
 
-    <h2>Data Storage and Security</h2>
-    <p>Your data is securely stored using Supabase, a trusted cloud database provider. We implement the following security measures:</p>
-    <ul>
-        <li>Encrypted data transmission (HTTPS/TLS)</li>
-        <li>Secure password hashing</li>
-        <li>Row-level security policies to ensure users can only access their own data</li>
-        <li>Regular security updates</li>
-    </ul>
+        <h3>Content you add</h3>
+        <ul>
+            <li><strong>Inventory:</strong> items in your freezer and fridge, including names, quantities, units, dates, drawers or compartments, tags, notes and prices you enter.</li>
+            <li><strong>Shopping list, meal plans and recipes:</strong> your shopping list, planned meals, saved recipes and recipe links.</li>
+            <li><strong>Households:</strong> household names, members and invitations, including the email address of anyone you invite.</li>
+            <li><strong>Activity history:</strong> a log of items added, changed, used or thrown out, visible to members of your household.</li>
+            <li><strong>Settings:</strong> for example custom units and freezer settings.</li>
+        </ul>
 
-    <h2>Third-Party Services</h2>
-    <p>We use the following third-party service:</p>
-    <ul>
-        <li><strong>Supabase:</strong> Database and authentication service. Data is stored on Supabase servers. View their privacy policy at <a href="https://supabase.com/privacy">https://supabase.com/privacy</a></li>
-    </ul>
+        <h3>Device information</h3>
+        <p>When you open the app while signed in, we record your device platform (iOS or Android) and operating system version, the device model (Android only), the app version, the app language and when you last opened the app. We use this to find and fix problems and to decide which devices and versions to support.</p>
 
-    <h2>Data Sharing</h2>
-    <p>We do not sell, rent, or share your personal information with third parties except:</p>
-    <ul>
-        <li><strong>With Your Consent:</strong> When you share household data with family members</li>
-        <li><strong>Service Providers:</strong> Supabase, which operates under strict data protection standards</li>
-        <li><strong>Legal Requirements:</strong> If required by law or to protect our rights</li>
-    </ul>
+        <h3>Purchases</h3>
+        <p>If you buy Freezely Pro, the payment is handled by the Apple App Store or Google Play. We never receive your card or payment details. We receive your subscription status through RevenueCat so we can unlock Pro features on all your devices.</p>
 
-    <h2>Your Rights</h2>
-    <p>You have the following rights regarding your data:</p>
-    <ul>
-        <li><strong>Access:</strong> View all your stored data within the app</li>
-        <li><strong>Deletion:</strong> Delete individual items or your entire account</li>
-        <li><strong>Export:</strong> Request a copy of your data</li>
-        <li><strong>Correction:</strong> Edit or update your information at any time</li>
-    </ul>
+        <h3>Stored only on your device</h3>
+        <p>Preferences such as language, date format, currency and notification settings are stored on your device and are not sent to us.</p>
 
-    <h2>Data Retention</h2>
-    <p>We retain your data as long as your account is active. When you delete your account, all associated data is permanently removed from our systems within 30 days.</p>
+        <h2>Camera, Photos and AI Features</h2>
+        <ul>
+            <li><strong>Barcode scanning:</strong> the camera is used on your device to read a barcode. Only the barcode number is sent to Open Food Facts to look up the product name. No image leaves your device.</li>
+            <li><strong>Receipt and recipe scanning (Pro):</strong> photos you take or choose are sent through our server to Groq, an AI provider, so the text can be read and turned into items or a recipe. We do not store these photos. Receipts can include store details or the last digits of a payment card; we only use the item lines.</li>
+            <li><strong>Recipes from a web link:</strong> when you add a recipe link, our server downloads that web page and sends its text to Groq to extract the recipe.</li>
+            <li><strong>Recipe suggestions and meal plans:</strong> to suggest recipes, we send the names of items in your inventory, the options you choose and your app language to Groq. We do not send your email address or other account details.</li>
+        </ul>
+        <p>Camera and photo access is only used when you start one of these features, and you can turn it off at any time in your device settings.</p>
 
-    <h2>Children's Privacy</h2>
-    <p>Freezely is not directed to children under 13. We do not knowingly collect information from children under 13. If you believe a child has provided us with personal information, please contact us.</p>
+        <h2>Notifications</h2>
+        <p>Expiry reminders are scheduled locally on your device. We do not collect push tokens and no notification data is sent to a server.</p>
 
-    <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+        <h2>Face ID, Touch ID and Fingerprint</h2>
+        <p>If you turn on biometric unlock, the check is handled entirely by your device's operating system. We never receive or store any biometric data.</p>
 
-    <h2>No Tracking or Advertising</h2>
-    <p>Freezely does not:</p>
-    <ul>
-        <li>Track your activity across other apps or websites</li>
-        <li>Display advertisements</li>
-        <li>Sell your data to advertisers</li>
-        <li>Use your data for marketing purposes</li>
-    </ul>
+        <h2>How We Use Your Information</h2>
+        <ul>
+            <li>To provide the app's features and sync your data across your devices.</li>
+            <li>To let you share inventory, shopping lists and meal plans with your household.</li>
+            <li>To provide Freezely Pro to subscribers.</li>
+            <li>To answer support requests, find and fix bugs, and keep the service secure.</li>
+        </ul>
+        <p>We do not use your data for advertising or profiling.</p>
 
-    <div class="contact">
-        <h2>Contact Us</h2>
-        <p>If you have questions about this Privacy Policy or your data, please contact us:</p>
-        <p><strong>Email:</strong> nicolajhansen97@gmail.com</p>
-        <p><strong>Support:</strong> <a href="https://nicolajhansen97.github.io/freezely-support/">freezely-support</a></p>
-    </div>
+        <h2>Legal Basis (EU/EEA Users)</h2>
+        <ul>
+            <li><strong>Contract:</strong> processing your account, content and purchases is necessary to provide the app you have asked to use.</li>
+            <li><strong>Legitimate interest:</strong> device information is used to keep the app working and secure.</li>
+            <li><strong>Consent:</strong> camera, photo and notification access is only used after you allow it, and you can withdraw that permission in your device settings.</li>
+            <li><strong>Legal obligation:</strong> where we are required by law to keep or share information.</li>
+        </ul>
 
-    <p style="text-align: center; margin-top: 40px; color: #888; font-size: 14px;">
-        © 2026 Freezely. All rights reserved.
-    </p>
+        <h2>Service Providers</h2>
+        <p>We use the following providers to run Freezely. They only process data on our behalf and for the purposes described above.</p>
+        <ul>
+            <li><strong>Supabase</strong> – database, authentication and server functions. Your data is stored in the EU (Ireland). <a href="https://supabase.com/privacy">Privacy policy</a></li>
+            <li><strong>Groq</strong> – AI processing for recipe suggestions, meal plans and scanning (USA). <a href="https://groq.com/privacy-policy/">Privacy policy</a></li>
+            <li><strong>RevenueCat</strong> – subscription management (USA). <a href="https://www.revenuecat.com/privacy">Privacy policy</a></li>
+            <li><strong>Apple App Store and Google Play</strong> – app distribution and payments. <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></li>
+            <li><strong>Expo</strong> – delivery of app updates; your device contacts Expo's servers to check for updates. <a href="https://expo.dev/privacy">Privacy policy</a></li>
+            <li><strong>Open Food Facts</strong> – product lookup by barcode (only the barcode number is sent). <a href="https://world.openfoodfacts.org/privacy">Privacy policy</a></li>
+        </ul>
+
+        <h2>International Data Transfers</h2>
+        <p>Some providers are based in the USA. When data is transferred outside the EU/EEA, it is protected by appropriate safeguards such as the EU Standard Contractual Clauses or the EU-U.S. Data Privacy Framework.</p>
+
+        <h2>Data Sharing</h2>
+        <p>We do not sell or rent your personal information. We only share it:</p>
+        <ul>
+            <li><strong>With your household:</strong> members of a household you create or join can see its inventory, lists, meal plans and activity.</li>
+            <li><strong>With service providers:</strong> as listed above.</li>
+            <li><strong>When required by law:</strong> or to protect our rights and the safety of our users.</li>
+        </ul>
+
+        <h2>Data Storage and Security</h2>
+        <ul>
+            <li>All data is encrypted in transit (HTTPS/TLS).</li>
+            <li>Passwords are hashed and never stored in plain text.</li>
+            <li>Row-level security makes sure you can only access your own data and data shared with your household.</li>
+        </ul>
+
+        <h2>Data Retention</h2>
+        <p>We keep your data for as long as your account is active. When your account is deleted, your data is permanently removed within 30 days. Copies in backups are removed when those backups are overwritten.</p>
+
+        <h2>Your Rights</h2>
+        <p>Depending on where you live, you have the right to:</p>
+        <ul>
+            <li><strong>Access</strong> the personal data we hold about you.</li>
+            <li><strong>Correct</strong> inaccurate data – most of it you can edit directly in the app.</li>
+            <li><strong>Delete</strong> your data and account – see <a href="freezely/delete-account.html">how to delete your account</a>.</li>
+            <li><strong>Export</strong> your data in a portable format.</li>
+            <li><strong>Object to or restrict</strong> certain processing.</li>
+            <li><strong>Withdraw consent</strong> at any time, for example by turning off camera or notification access.</li>
+            <li><strong>Complain</strong> to a data protection authority. In Denmark this is Datatilsynet (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>).</li>
+        </ul>
+        <p>To use any of these rights, email us from the address linked to your account.</p>
+
+        <h2>Children's Privacy</h2>
+        <p>Freezely is not directed to children under 13. We do not knowingly collect information from children under 13. If you believe a child has given us personal information, please contact us and we will delete it.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this policy from time to time. We will change the "Last updated" date above, and for significant changes we will let you know in the app.</p>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <p>If you have questions about this policy or your data, please contact us:</p>
+            <p><strong>Email:</strong> <a href="mailto:nicolajdeveloper@gmail.com">nicolajdeveloper@gmail.com</a></p>
+        </div>
+    </article>
+
+    <!-- ============================ DANSK ============================ -->
+    <article lang="da" data-lang="da" hidden>
+        <h1>Privatlivspolitik for Freezely</h1>
+        <p class="last-updated">Sidst opdateret: 1. december 2026</p>
+
+        <h2>Introduktion</h2>
+        <p>Freezely er en app til at holde styr på, hvad der er i din fryser og dit køleskab, planlægge måltider og håndtere din indkøbsliste. Freezely er udviklet af en uafhængig udvikler, som er dataansvarlig for de personoplysninger, der er beskrevet i denne politik. Politikken forklarer, hvad vi indsamler, hvorfor, hvem der hjælper os med at behandle det, og hvilke rettigheder du har.</p>
+
+        <div class="summary">
+            <p><strong>Kort fortalt:</strong></p>
+            <ul>
+                <li>Vi indsamler kun det, der er nødvendigt for at appen kan fungere.</li>
+                <li>Vi viser ikke reklamer, sporer dig ikke på tværs af andre apps eller hjemmesider og sælger ikke dine data.</li>
+                <li>Du kan til enhver tid bede om at se, eksportere eller slette dine data.</li>
+            </ul>
+        </div>
+
+        <h2>Oplysninger vi indsamler</h2>
+
+        <h3>Kontooplysninger</h3>
+        <ul>
+            <li><strong>E-mailadresse:</strong> bruges til at oprette din konto, logge ind, nulstille din adgangskode og modtage invitationer til husstande.</li>
+            <li><strong>Adgangskode:</strong> gemmes kun i krypteret (hashet) form hos vores login-udbyder. Vi kan ikke se den.</li>
+            <li><strong>Bruger-id:</strong> en tilfældig identifikator, der oprettes automatisk til din konto.</li>
+        </ul>
+
+        <h3>Indhold du tilføjer</h3>
+        <ul>
+            <li><strong>Beholdning:</strong> varer i din fryser og dit køleskab, herunder navne, mængder, enheder, datoer, skuffer eller rum, tags, noter og priser, du indtaster.</li>
+            <li><strong>Indkøbsliste, madplaner og opskrifter:</strong> din indkøbsliste, planlagte måltider, gemte opskrifter og opskriftslinks.</li>
+            <li><strong>Husstande:</strong> navne på husstande, medlemmer og invitationer, herunder e-mailadressen på dem, du inviterer.</li>
+            <li><strong>Aktivitetshistorik:</strong> en log over varer, der er tilføjet, ændret, brugt eller smidt ud, som medlemmer af din husstand kan se.</li>
+            <li><strong>Indstillinger:</strong> for eksempel egne enheder og fryserindstillinger.</li>
+        </ul>
+
+        <h3>Enhedsoplysninger</h3>
+        <p>Når du åbner appen, mens du er logget ind, registrerer vi din platform (iOS eller Android) og styresystemets version, enhedsmodel (kun Android), appversion, appens sprog og hvornår du sidst åbnede appen. Vi bruger det til at finde og rette fejl og til at beslutte, hvilke enheder og versioner vi understøtter.</p>
+
+        <h3>Køb</h3>
+        <p>Hvis du køber Freezely Pro, håndteres betalingen af Apple App Store eller Google Play. Vi modtager aldrig dine kort- eller betalingsoplysninger. Vi modtager din abonnementsstatus via RevenueCat, så vi kan låse Pro-funktioner op på alle dine enheder.</p>
+
+        <h3>Gemmes kun på din enhed</h3>
+        <p>Præferencer som sprog, datoformat, valuta og notifikationsindstillinger gemmes på din enhed og sendes ikke til os.</p>
+
+        <h2>Kamera, billeder og AI-funktioner</h2>
+        <ul>
+            <li><strong>Stregkodescanning:</strong> kameraet bruges på din enhed til at læse en stregkode. Kun stregkodenummeret sendes til Open Food Facts for at slå produktnavnet op. Intet billede forlader din enhed.</li>
+            <li><strong>Scanning af kvitteringer og opskrifter (Pro):</strong> billeder, du tager eller vælger, sendes via vores server til Groq, en AI-udbyder, så teksten kan læses og omdannes til varer eller en opskrift. Vi gemmer ikke billederne. Kvitteringer kan indeholde butiksoplysninger eller de sidste cifre af et betalingskort; vi bruger kun varelinjerne.</li>
+            <li><strong>Opskrifter fra et link:</strong> når du tilføjer et opskriftslink, henter vores server websiden og sender dens tekst til Groq for at udtrække opskriften.</li>
+            <li><strong>Opskriftsforslag og madplaner:</strong> for at foreslå opskrifter sender vi navnene på varerne i din beholdning, de valg du træffer, og appens sprog til Groq. Vi sender ikke din e-mailadresse eller andre kontooplysninger.</li>
+        </ul>
+        <p>Adgang til kamera og billeder bruges kun, når du starter en af disse funktioner, og du kan til enhver tid slå den fra i din enheds indstillinger.</p>
+
+        <h2>Notifikationer</h2>
+        <p>Påmindelser om udløbsdatoer planlægges lokalt på din enhed. Vi indsamler ikke push-tokens, og der sendes ingen notifikationsdata til en server.</p>
+
+        <h2>Face ID, Touch ID og fingeraftryk</h2>
+        <p>Hvis du slår biometrisk oplåsning til, håndteres kontrollen helt af din enheds styresystem. Vi modtager eller gemmer aldrig biometriske data.</p>
+
+        <h2>Sådan bruger vi dine oplysninger</h2>
+        <ul>
+            <li>Til at levere appens funktioner og synkronisere dine data på tværs af dine enheder.</li>
+            <li>Til at lade dig dele beholdning, indkøbslister og madplaner med din husstand.</li>
+            <li>Til at levere Freezely Pro til abonnenter.</li>
+            <li>Til at besvare supporthenvendelser, finde og rette fejl og holde tjenesten sikker.</li>
+        </ul>
+        <p>Vi bruger ikke dine data til reklamer eller profilering.</p>
+
+        <h2>Retsgrundlag (brugere i EU/EØS)</h2>
+        <ul>
+            <li><strong>Kontrakt:</strong> behandling af din konto, dit indhold og dine køb er nødvendig for at levere den app, du har valgt at bruge.</li>
+            <li><strong>Legitim interesse:</strong> enhedsoplysninger bruges til at holde appen fungerende og sikker.</li>
+            <li><strong>Samtykke:</strong> adgang til kamera, billeder og notifikationer bruges kun, efter du har givet tilladelse, og du kan trække tilladelsen tilbage i din enheds indstillinger.</li>
+            <li><strong>Retlig forpligtelse:</strong> når loven kræver, at vi opbevarer eller udleverer oplysninger.</li>
+        </ul>
+
+        <h2>Databehandlere</h2>
+        <p>Vi bruger følgende udbydere til at drive Freezely. De behandler kun data på vores vegne og til de formål, der er beskrevet ovenfor.</p>
+        <ul>
+            <li><strong>Supabase</strong> – database, login og serverfunktioner. Dine data opbevares i EU (Irland). <a href="https://supabase.com/privacy">Privatlivspolitik</a></li>
+            <li><strong>Groq</strong> – AI-behandling til opskriftsforslag, madplaner og scanning (USA). <a href="https://groq.com/privacy-policy/">Privatlivspolitik</a></li>
+            <li><strong>RevenueCat</strong> – håndtering af abonnementer (USA). <a href="https://www.revenuecat.com/privacy">Privatlivspolitik</a></li>
+            <li><strong>Apple App Store og Google Play</strong> – distribution af appen og betalinger. <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></li>
+            <li><strong>Expo</strong> – levering af appopdateringer; din enhed kontakter Expos servere for at tjekke for opdateringer. <a href="https://expo.dev/privacy">Privatlivspolitik</a></li>
+            <li><strong>Open Food Facts</strong> – opslag af produkter via stregkode (kun stregkodenummeret sendes). <a href="https://world.openfoodfacts.org/privacy">Privatlivspolitik</a></li>
+        </ul>
+
+        <h2>Overførsel af data til lande uden for EU</h2>
+        <p>Nogle udbydere har base i USA. Når data overføres uden for EU/EØS, er de beskyttet af passende garantier som EU's standardkontraktbestemmelser eller EU-U.S. Data Privacy Framework.</p>
+
+        <h2>Deling af data</h2>
+        <p>Vi sælger eller udlejer ikke dine personoplysninger. Vi deler dem kun:</p>
+        <ul>
+            <li><strong>Med din husstand:</strong> medlemmer af en husstand, du opretter eller tilslutter dig, kan se dens beholdning, lister, madplaner og aktivitet.</li>
+            <li><strong>Med databehandlere:</strong> som angivet ovenfor.</li>
+            <li><strong>Når loven kræver det:</strong> eller for at beskytte vores rettigheder og vores brugeres sikkerhed.</li>
+        </ul>
+
+        <h2>Opbevaring og sikkerhed</h2>
+        <ul>
+            <li>Alle data krypteres under overførsel (HTTPS/TLS).</li>
+            <li>Adgangskoder hashes og gemmes aldrig i klartekst.</li>
+            <li>Sikkerhed på rækkeniveau sikrer, at du kun har adgang til dine egne data og data, der deles med din husstand.</li>
+        </ul>
+
+        <h2>Opbevaringsperiode</h2>
+        <p>Vi opbevarer dine data, så længe din konto er aktiv. Når din konto slettes, fjernes dine data permanent inden for 30 dage. Kopier i sikkerhedskopier fjernes, når disse sikkerhedskopier overskrives.</p>
+
+        <h2>Dine rettigheder</h2>
+        <p>Afhængigt af hvor du bor, har du ret til at:</p>
+        <ul>
+            <li><strong>Få indsigt</strong> i de personoplysninger, vi har om dig.</li>
+            <li><strong>Få rettet</strong> forkerte oplysninger – det meste kan du selv redigere direkte i appen.</li>
+            <li><strong>Få slettet</strong> dine data og din konto – se <a href="freezely/delete-account.html">hvordan du sletter din konto</a>.</li>
+            <li><strong>Eksportere</strong> dine data i et overførbart format.</li>
+            <li><strong>Gøre indsigelse mod eller begrænse</strong> visse former for behandling.</li>
+            <li><strong>Trække dit samtykke tilbage</strong> når som helst, for eksempel ved at slå adgang til kamera eller notifikationer fra.</li>
+            <li><strong>Klage</strong> til en databeskyttelsesmyndighed. I Danmark er det Datatilsynet (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>).</li>
+        </ul>
+        <p>Hvis du vil bruge en af disse rettigheder, så skriv til os fra den e-mailadresse, der er knyttet til din konto.</p>
+
+        <h2>Børns privatliv</h2>
+        <p>Freezely er ikke rettet mod børn under 13 år. Vi indsamler ikke bevidst oplysninger fra børn under 13 år. Hvis du mener, at et barn har givet os personoplysninger, så kontakt os, så sletter vi dem.</p>
+
+        <h2>Ændringer i denne politik</h2>
+        <p>Vi kan opdatere denne politik fra tid til anden. Vi ændrer datoen for "Sidst opdateret" ovenfor, og ved væsentlige ændringer giver vi besked i appen.</p>
+
+        <div class="contact">
+            <h2>Kontakt os</h2>
+            <p>Hvis du har spørgsmål til denne politik eller dine data, er du velkommen til at kontakte os:</p>
+            <p><strong>E-mail:</strong> <a href="mailto:nicolajdeveloper@gmail.com">nicolajdeveloper@gmail.com</a></p>
+        </div>
+    </article>
+
+    <!-- ============================ DEUTSCH ============================ -->
+    <article lang="de" data-lang="de" hidden>
+        <h1>Datenschutzerklärung für Freezely</h1>
+        <p class="last-updated">Zuletzt aktualisiert: 1. Dezember 2026</p>
+
+        <h2>Einleitung</h2>
+        <p>Freezely ist eine App, mit der du den Überblick über den Inhalt deines Gefrierschranks und Kühlschranks behältst, Mahlzeiten planst und deine Einkaufsliste verwaltest. Freezely wird von einem unabhängigen Entwickler betrieben, der Verantwortlicher für die in dieser Erklärung beschriebenen personenbezogenen Daten ist. Diese Erklärung beschreibt, welche Daten wir erheben, warum, wer uns bei der Verarbeitung hilft und welche Rechte du hast.</p>
+
+        <div class="summary">
+            <p><strong>Kurz gesagt:</strong></p>
+            <ul>
+                <li>Wir erheben nur, was für den Betrieb der App nötig ist.</li>
+                <li>Wir zeigen keine Werbung, verfolgen dich nicht über andere Apps oder Websites hinweg und verkaufen deine Daten nicht.</li>
+                <li>Du kannst jederzeit verlangen, deine Daten einzusehen, zu exportieren oder zu löschen.</li>
+            </ul>
+        </div>
+
+        <h2>Welche Daten wir erheben</h2>
+
+        <h3>Kontodaten</h3>
+        <ul>
+            <li><strong>E-Mail-Adresse:</strong> zum Erstellen deines Kontos, zur Anmeldung, zum Zurücksetzen deines Passworts und für Einladungen in Haushalte.</li>
+            <li><strong>Passwort:</strong> wird von unserem Anmeldedienst nur gehasht gespeichert. Wir können es nicht sehen.</li>
+            <li><strong>Benutzer-ID:</strong> eine zufällige Kennung, die automatisch für dein Konto erstellt wird.</li>
+        </ul>
+
+        <h3>Von dir hinzugefügte Inhalte</h3>
+        <ul>
+            <li><strong>Bestand:</strong> Artikel in deinem Gefrierschrank und Kühlschrank, einschließlich Namen, Mengen, Einheiten, Daten, Schubladen oder Fächer, Tags, Notizen und Preise, die du eingibst.</li>
+            <li><strong>Einkaufsliste, Essenspläne und Rezepte:</strong> deine Einkaufsliste, geplante Mahlzeiten, gespeicherte Rezepte und Rezeptlinks.</li>
+            <li><strong>Haushalte:</strong> Namen von Haushalten, Mitglieder und Einladungen, einschließlich der E-Mail-Adresse von Personen, die du einlädst.</li>
+            <li><strong>Aktivitätsverlauf:</strong> ein Protokoll der hinzugefügten, geänderten, verbrauchten oder weggeworfenen Artikel, das die Mitglieder deines Haushalts sehen können.</li>
+            <li><strong>Einstellungen:</strong> zum Beispiel eigene Einheiten und Gefrierschrank-Einstellungen.</li>
+        </ul>
+
+        <h3>Geräteinformationen</h3>
+        <p>Wenn du die App angemeldet öffnest, erfassen wir deine Plattform (iOS oder Android) und Betriebssystemversion, das Gerätemodell (nur Android), die App-Version, die App-Sprache und wann du die App zuletzt geöffnet hast. Wir nutzen diese Angaben, um Fehler zu finden und zu beheben und um zu entscheiden, welche Geräte und Versionen wir unterstützen.</p>
+
+        <h3>Käufe</h3>
+        <p>Wenn du Freezely Pro kaufst, wird die Zahlung über den Apple App Store oder Google Play abgewickelt. Wir erhalten niemals deine Karten- oder Zahlungsdaten. Über RevenueCat erhalten wir deinen Abo-Status, damit wir Pro-Funktionen auf all deinen Geräten freischalten können.</p>
+
+        <h3>Nur auf deinem Gerät gespeichert</h3>
+        <p>Einstellungen wie Sprache, Datumsformat, Währung und Benachrichtigungen werden auf deinem Gerät gespeichert und nicht an uns gesendet.</p>
+
+        <h2>Kamera, Fotos und KI-Funktionen</h2>
+        <ul>
+            <li><strong>Barcode-Scan:</strong> Die Kamera wird auf deinem Gerät verwendet, um einen Barcode zu lesen. Nur die Barcode-Nummer wird an Open Food Facts gesendet, um den Produktnamen nachzuschlagen. Kein Bild verlässt dein Gerät.</li>
+            <li><strong>Kassenbon- und Rezept-Scan (Pro):</strong> Fotos, die du aufnimmst oder auswählst, werden über unseren Server an Groq, einen KI-Anbieter, gesendet, damit der Text gelesen und in Artikel oder ein Rezept umgewandelt werden kann. Wir speichern diese Fotos nicht. Kassenbons können Angaben zum Geschäft oder die letzten Ziffern einer Zahlungskarte enthalten; wir verwenden nur die Artikelzeilen.</li>
+            <li><strong>Rezepte aus einem Link:</strong> Wenn du einen Rezeptlink hinzufügst, lädt unser Server diese Webseite herunter und sendet ihren Text an Groq, um das Rezept auszulesen.</li>
+            <li><strong>Rezeptvorschläge und Essenspläne:</strong> Um Rezepte vorzuschlagen, senden wir die Namen der Artikel in deinem Bestand, die von dir gewählten Optionen und deine App-Sprache an Groq. Wir senden weder deine E-Mail-Adresse noch andere Kontodaten.</li>
+        </ul>
+        <p>Der Zugriff auf Kamera und Fotos wird nur genutzt, wenn du eine dieser Funktionen startest, und du kannst ihn jederzeit in den Einstellungen deines Geräts deaktivieren.</p>
+
+        <h2>Benachrichtigungen</h2>
+        <p>Erinnerungen an Ablaufdaten werden lokal auf deinem Gerät geplant. Wir erheben keine Push-Tokens, und es werden keine Benachrichtigungsdaten an einen Server gesendet.</p>
+
+        <h2>Face ID, Touch ID und Fingerabdruck</h2>
+        <p>Wenn du die biometrische Entsperrung aktivierst, erfolgt die Prüfung vollständig durch das Betriebssystem deines Geräts. Wir erhalten oder speichern niemals biometrische Daten.</p>
+
+        <h2>Wie wir deine Daten verwenden</h2>
+        <ul>
+            <li>Um die Funktionen der App bereitzustellen und deine Daten zwischen deinen Geräten zu synchronisieren.</li>
+            <li>Um dir zu ermöglichen, Bestand, Einkaufslisten und Essenspläne mit deinem Haushalt zu teilen.</li>
+            <li>Um Abonnenten Freezely Pro bereitzustellen.</li>
+            <li>Um Supportanfragen zu beantworten, Fehler zu finden und zu beheben und den Dienst sicher zu halten.</li>
+        </ul>
+        <p>Wir verwenden deine Daten nicht für Werbung oder Profilbildung.</p>
+
+        <h2>Rechtsgrundlage (Nutzer in der EU/im EWR)</h2>
+        <ul>
+            <li><strong>Vertrag:</strong> Die Verarbeitung deines Kontos, deiner Inhalte und Käufe ist erforderlich, um die von dir gewünschte App bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO).</li>
+            <li><strong>Berechtigtes Interesse:</strong> Geräteinformationen werden verwendet, um die App funktionsfähig und sicher zu halten (Art. 6 Abs. 1 lit. f DSGVO).</li>
+            <li><strong>Einwilligung:</strong> Der Zugriff auf Kamera, Fotos und Benachrichtigungen wird erst nach deiner Erlaubnis genutzt, die du in den Geräteeinstellungen widerrufen kannst (Art. 6 Abs. 1 lit. a DSGVO).</li>
+            <li><strong>Rechtliche Verpflichtung:</strong> wenn wir gesetzlich verpflichtet sind, Daten aufzubewahren oder herauszugeben (Art. 6 Abs. 1 lit. c DSGVO).</li>
+        </ul>
+
+        <h2>Dienstleister</h2>
+        <p>Wir nutzen die folgenden Anbieter für den Betrieb von Freezely. Sie verarbeiten Daten nur in unserem Auftrag und für die oben beschriebenen Zwecke.</p>
+        <ul>
+            <li><strong>Supabase</strong> – Datenbank, Anmeldung und Serverfunktionen. Deine Daten werden in der EU (Irland) gespeichert. <a href="https://supabase.com/privacy">Datenschutzerklärung</a></li>
+            <li><strong>Groq</strong> – KI-Verarbeitung für Rezeptvorschläge, Essenspläne und Scans (USA). <a href="https://groq.com/privacy-policy/">Datenschutzerklärung</a></li>
+            <li><strong>RevenueCat</strong> – Abo-Verwaltung (USA). <a href="https://www.revenuecat.com/privacy">Datenschutzerklärung</a></li>
+            <li><strong>Apple App Store und Google Play</strong> – Vertrieb der App und Zahlungen. <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></li>
+            <li><strong>Expo</strong> – Auslieferung von App-Updates; dein Gerät kontaktiert die Server von Expo, um nach Updates zu suchen. <a href="https://expo.dev/privacy">Datenschutzerklärung</a></li>
+            <li><strong>Open Food Facts</strong> – Produktsuche per Barcode (nur die Barcode-Nummer wird gesendet). <a href="https://world.openfoodfacts.org/privacy">Datenschutzerklärung</a></li>
+        </ul>
+
+        <h2>Internationale Datenübermittlung</h2>
+        <p>Einige Anbieter haben ihren Sitz in den USA. Werden Daten außerhalb der EU/des EWR übermittelt, sind sie durch geeignete Garantien wie die EU-Standardvertragsklauseln oder das EU-U.S. Data Privacy Framework geschützt.</p>
+
+        <h2>Weitergabe von Daten</h2>
+        <p>Wir verkaufen oder vermieten deine personenbezogenen Daten nicht. Wir geben sie nur weiter:</p>
+        <ul>
+            <li><strong>An deinen Haushalt:</strong> Mitglieder eines Haushalts, den du erstellst oder dem du beitrittst, können dessen Bestand, Listen, Essenspläne und Aktivität sehen.</li>
+            <li><strong>An Dienstleister:</strong> wie oben aufgeführt.</li>
+            <li><strong>Wenn das Gesetz es verlangt:</strong> oder um unsere Rechte und die Sicherheit unserer Nutzer zu schützen.</li>
+        </ul>
+
+        <h2>Speicherung und Sicherheit</h2>
+        <ul>
+            <li>Alle Daten werden bei der Übertragung verschlüsselt (HTTPS/TLS).</li>
+            <li>Passwörter werden gehasht und niemals im Klartext gespeichert.</li>
+            <li>Sicherheitsrichtlinien auf Zeilenebene stellen sicher, dass du nur auf deine eigenen Daten und die mit deinem Haushalt geteilten Daten zugreifen kannst.</li>
+        </ul>
+
+        <h2>Speicherdauer</h2>
+        <p>Wir speichern deine Daten, solange dein Konto aktiv ist. Wenn dein Konto gelöscht wird, werden deine Daten innerhalb von 30 Tagen dauerhaft entfernt. Kopien in Sicherungen werden entfernt, sobald diese Sicherungen überschrieben werden.</p>
+
+        <h2>Deine Rechte</h2>
+        <p>Je nach Wohnort hast du das Recht:</p>
+        <ul>
+            <li><strong>Auskunft</strong> über die personenbezogenen Daten zu erhalten, die wir über dich speichern.</li>
+            <li>Unrichtige Daten <strong>berichtigen</strong> zu lassen – die meisten kannst du direkt in der App bearbeiten.</li>
+            <li>Deine Daten und dein Konto <strong>löschen</strong> zu lassen – siehe <a href="freezely/delete-account.html">so löschst du dein Konto</a>.</li>
+            <li>Deine Daten in einem übertragbaren Format zu <strong>exportieren</strong>.</li>
+            <li>Bestimmten Verarbeitungen zu <strong>widersprechen oder sie einschränken</strong> zu lassen.</li>
+            <li>Deine <strong>Einwilligung</strong> jederzeit <strong>zu widerrufen</strong>, zum Beispiel indem du den Zugriff auf Kamera oder Benachrichtigungen deaktivierst.</li>
+            <li>Dich bei einer Datenschutzbehörde zu <strong>beschweren</strong>. In Dänemark ist das Datatilsynet (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>); du kannst dich auch an die Aufsichtsbehörde in deinem Land wenden.</li>
+        </ul>
+        <p>Um eines dieser Rechte auszuüben, schreib uns von der E-Mail-Adresse, die mit deinem Konto verknüpft ist.</p>
+
+        <h2>Datenschutz für Kinder</h2>
+        <p>Freezely richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine Daten von Kindern unter 13 Jahren. Wenn du glaubst, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktiere uns bitte, und wir löschen sie.</p>
+
+        <h2>Änderungen dieser Erklärung</h2>
+        <p>Wir können diese Erklärung von Zeit zu Zeit aktualisieren. Wir ändern dann das Datum „Zuletzt aktualisiert“ oben und informieren dich bei wesentlichen Änderungen in der App.</p>
+
+        <div class="contact">
+            <h2>Kontakt</h2>
+            <p>Wenn du Fragen zu dieser Erklärung oder zu deinen Daten hast, kontaktiere uns bitte:</p>
+            <p><strong>E-Mail:</strong> <a href="mailto:nicolajdeveloper@gmail.com">nicolajdeveloper@gmail.com</a></p>
+        </div>
+    </article>
+
+    <!-- ============================ FRANÇAIS ============================ -->
+    <article lang="fr" data-lang="fr" hidden>
+        <h1>Politique de confidentialité de Freezely</h1>
+        <p class="last-updated">Dernière mise à jour : 1er décembre 2026</p>
+
+        <h2>Introduction</h2>
+        <p>Freezely est une application qui vous aide à savoir ce que contiennent votre congélateur et votre réfrigérateur, à planifier vos repas et à gérer votre liste de courses. Freezely est développée par un développeur indépendant, responsable du traitement des données personnelles décrites dans cette politique. Celle-ci explique quelles données nous collectons, pourquoi, qui nous aide à les traiter et quels sont vos droits.</p>
+
+        <div class="summary">
+            <p><strong>En bref :</strong></p>
+            <ul>
+                <li>Nous ne collectons que ce qui est nécessaire au fonctionnement de l'application.</li>
+                <li>Nous n'affichons pas de publicité, ne vous suivons pas sur d'autres applications ou sites web et ne vendons pas vos données.</li>
+                <li>Vous pouvez à tout moment demander à consulter, exporter ou supprimer vos données.</li>
+            </ul>
+        </div>
+
+        <h2>Données que nous collectons</h2>
+
+        <h3>Informations de compte</h3>
+        <ul>
+            <li><strong>Adresse e-mail :</strong> utilisée pour créer votre compte, vous connecter, réinitialiser votre mot de passe et recevoir des invitations à un foyer.</li>
+            <li><strong>Mot de passe :</strong> conservé uniquement sous forme hachée par notre fournisseur d'authentification. Nous ne pouvons pas le voir.</li>
+            <li><strong>Identifiant utilisateur :</strong> un identifiant aléatoire créé automatiquement pour votre compte.</li>
+        </ul>
+
+        <h3>Contenu que vous ajoutez</h3>
+        <ul>
+            <li><strong>Inventaire :</strong> les articles de votre congélateur et de votre réfrigérateur, y compris les noms, quantités, unités, dates, tiroirs ou compartiments, étiquettes, notes et prix que vous saisissez.</li>
+            <li><strong>Liste de courses, plans de repas et recettes :</strong> votre liste de courses, vos repas planifiés, vos recettes enregistrées et liens de recettes.</li>
+            <li><strong>Foyers :</strong> noms des foyers, membres et invitations, y compris l'adresse e-mail des personnes que vous invitez.</li>
+            <li><strong>Historique d'activité :</strong> un journal des articles ajoutés, modifiés, consommés ou jetés, visible par les membres de votre foyer.</li>
+            <li><strong>Paramètres :</strong> par exemple les unités personnalisées et les réglages du congélateur.</li>
+        </ul>
+
+        <h3>Informations sur l'appareil</h3>
+        <p>Lorsque vous ouvrez l'application en étant connecté, nous enregistrons votre plateforme (iOS ou Android) et la version du système, le modèle de l'appareil (Android uniquement), la version de l'application, la langue de l'application et la date de votre dernière ouverture. Nous utilisons ces informations pour détecter et corriger les problèmes et pour décider quels appareils et versions prendre en charge.</p>
+
+        <h3>Achats</h3>
+        <p>Si vous achetez Freezely Pro, le paiement est géré par l'App Store d'Apple ou Google Play. Nous ne recevons jamais vos données de carte ou de paiement. Nous recevons le statut de votre abonnement via RevenueCat afin de débloquer les fonctionnalités Pro sur tous vos appareils.</p>
+
+        <h3>Stocké uniquement sur votre appareil</h3>
+        <p>Les préférences comme la langue, le format de date, la devise et les notifications sont stockées sur votre appareil et ne nous sont pas envoyées.</p>
+
+        <h2>Appareil photo, photos et fonctionnalités d'IA</h2>
+        <ul>
+            <li><strong>Scan de codes-barres :</strong> l'appareil photo est utilisé sur votre appareil pour lire un code-barres. Seul le numéro du code-barres est envoyé à Open Food Facts pour trouver le nom du produit. Aucune image ne quitte votre appareil.</li>
+            <li><strong>Scan de tickets de caisse et de recettes (Pro) :</strong> les photos que vous prenez ou choisissez sont envoyées via notre serveur à Groq, un fournisseur d'IA, afin que le texte soit lu et transformé en articles ou en recette. Nous ne conservons pas ces photos. Les tickets peuvent contenir des informations sur le magasin ou les derniers chiffres d'une carte de paiement ; nous n'utilisons que les lignes d'articles.</li>
+            <li><strong>Recettes à partir d'un lien :</strong> lorsque vous ajoutez un lien de recette, notre serveur télécharge la page web et envoie son texte à Groq pour en extraire la recette.</li>
+            <li><strong>Suggestions de recettes et plans de repas :</strong> pour vous proposer des recettes, nous envoyons à Groq le nom des articles de votre inventaire, les options que vous choisissez et la langue de l'application. Nous n'envoyons ni votre adresse e-mail ni d'autres informations de compte.</li>
+        </ul>
+        <p>L'accès à l'appareil photo et aux photos n'est utilisé que lorsque vous lancez l'une de ces fonctionnalités, et vous pouvez le désactiver à tout moment dans les réglages de votre appareil.</p>
+
+        <h2>Notifications</h2>
+        <p>Les rappels de date de péremption sont programmés localement sur votre appareil. Nous ne collectons pas de jetons push et aucune donnée de notification n'est envoyée à un serveur.</p>
+
+        <h2>Face ID, Touch ID et empreinte digitale</h2>
+        <p>Si vous activez le déverrouillage biométrique, la vérification est entièrement gérée par le système d'exploitation de votre appareil. Nous ne recevons ni ne conservons jamais de données biométriques.</p>
+
+        <h2>Utilisation de vos données</h2>
+        <ul>
+            <li>Fournir les fonctionnalités de l'application et synchroniser vos données entre vos appareils.</li>
+            <li>Vous permettre de partager l'inventaire, les listes de courses et les plans de repas avec votre foyer.</li>
+            <li>Fournir Freezely Pro aux abonnés.</li>
+            <li>Répondre aux demandes d'assistance, détecter et corriger les bugs et assurer la sécurité du service.</li>
+        </ul>
+        <p>Nous n'utilisons pas vos données à des fins publicitaires ou de profilage.</p>
+
+        <h2>Base juridique (utilisateurs de l'UE/EEE)</h2>
+        <ul>
+            <li><strong>Contrat :</strong> le traitement de votre compte, de votre contenu et de vos achats est nécessaire pour fournir l'application que vous avez choisi d'utiliser.</li>
+            <li><strong>Intérêt légitime :</strong> les informations sur l'appareil servent à maintenir l'application fonctionnelle et sécurisée.</li>
+            <li><strong>Consentement :</strong> l'accès à l'appareil photo, aux photos et aux notifications n'est utilisé qu'après votre autorisation, que vous pouvez retirer dans les réglages de votre appareil.</li>
+            <li><strong>Obligation légale :</strong> lorsque la loi nous oblige à conserver ou à communiquer des informations.</li>
+        </ul>
+
+        <h2>Prestataires de services</h2>
+        <p>Nous faisons appel aux prestataires suivants pour faire fonctionner Freezely. Ils ne traitent les données que pour notre compte et aux fins décrites ci-dessus.</p>
+        <ul>
+            <li><strong>Supabase</strong> – base de données, authentification et fonctions serveur. Vos données sont stockées dans l'UE (Irlande). <a href="https://supabase.com/privacy">Politique de confidentialité</a></li>
+            <li><strong>Groq</strong> – traitement par IA pour les suggestions de recettes, les plans de repas et les scans (États-Unis). <a href="https://groq.com/privacy-policy/">Politique de confidentialité</a></li>
+            <li><strong>RevenueCat</strong> – gestion des abonnements (États-Unis). <a href="https://www.revenuecat.com/privacy">Politique de confidentialité</a></li>
+            <li><strong>App Store d'Apple et Google Play</strong> – distribution de l'application et paiements. <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></li>
+            <li><strong>Expo</strong> – distribution des mises à jour de l'application ; votre appareil contacte les serveurs d'Expo pour vérifier les mises à jour. <a href="https://expo.dev/privacy">Politique de confidentialité</a></li>
+            <li><strong>Open Food Facts</strong> – recherche de produits par code-barres (seul le numéro du code-barres est envoyé). <a href="https://world.openfoodfacts.org/privacy">Politique de confidentialité</a></li>
+        </ul>
+
+        <h2>Transferts internationaux de données</h2>
+        <p>Certains prestataires sont établis aux États-Unis. Lorsque des données sont transférées hors de l'UE/EEE, elles sont protégées par des garanties appropriées, comme les clauses contractuelles types de l'UE ou le cadre de protection des données UE-États-Unis (Data Privacy Framework).</p>
+
+        <h2>Partage des données</h2>
+        <p>Nous ne vendons ni ne louons vos données personnelles. Nous ne les partageons que :</p>
+        <ul>
+            <li><strong>Avec votre foyer :</strong> les membres d'un foyer que vous créez ou rejoignez peuvent voir son inventaire, ses listes, ses plans de repas et son activité.</li>
+            <li><strong>Avec nos prestataires :</strong> comme indiqué ci-dessus.</li>
+            <li><strong>Lorsque la loi l'exige :</strong> ou pour protéger nos droits et la sécurité de nos utilisateurs.</li>
+        </ul>
+
+        <h2>Stockage et sécurité des données</h2>
+        <ul>
+            <li>Toutes les données sont chiffrées lors de leur transmission (HTTPS/TLS).</li>
+            <li>Les mots de passe sont hachés et ne sont jamais stockés en clair.</li>
+            <li>Une sécurité au niveau des lignes garantit que vous n'accédez qu'à vos propres données et à celles partagées avec votre foyer.</li>
+        </ul>
+
+        <h2>Durée de conservation</h2>
+        <p>Nous conservons vos données tant que votre compte est actif. Lorsque votre compte est supprimé, vos données sont définitivement effacées dans un délai de 30 jours. Les copies figurant dans les sauvegardes sont supprimées lorsque ces sauvegardes sont écrasées.</p>
+
+        <h2>Vos droits</h2>
+        <p>Selon votre lieu de résidence, vous avez le droit de :</p>
+        <ul>
+            <li><strong>Accéder</strong> aux données personnelles que nous détenons sur vous.</li>
+            <li><strong>Rectifier</strong> des données inexactes – vous pouvez modifier la plupart d'entre elles directement dans l'application.</li>
+            <li><strong>Supprimer</strong> vos données et votre compte – voir <a href="freezely/delete-account.html">comment supprimer votre compte</a>.</li>
+            <li><strong>Exporter</strong> vos données dans un format portable.</li>
+            <li><strong>Vous opposer à</strong> certains traitements <strong>ou les limiter</strong>.</li>
+            <li><strong>Retirer votre consentement</strong> à tout moment, par exemple en désactivant l'accès à l'appareil photo ou aux notifications.</li>
+            <li><strong>Introduire une réclamation</strong> auprès d'une autorité de protection des données. Au Danemark, il s'agit du Datatilsynet (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>) ; en France, de la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</li>
+        </ul>
+        <p>Pour exercer l'un de ces droits, écrivez-nous depuis l'adresse e-mail associée à votre compte.</p>
+
+        <h2>Protection des enfants</h2>
+        <p>Freezely ne s'adresse pas aux enfants de moins de 13 ans. Nous ne collectons pas sciemment de données auprès d'enfants de moins de 13 ans. Si vous pensez qu'un enfant nous a fourni des données personnelles, contactez-nous et nous les supprimerons.</p>
+
+        <h2>Modifications de cette politique</h2>
+        <p>Nous pouvons mettre à jour cette politique de temps à autre. Nous modifierons alors la date de « Dernière mise à jour » ci-dessus et, en cas de changement important, nous vous en informerons dans l'application.</p>
+
+        <div class="contact">
+            <h2>Nous contacter</h2>
+            <p>Pour toute question concernant cette politique ou vos données, contactez-nous :</p>
+            <p><strong>E-mail :</strong> <a href="mailto:nicolajdeveloper@gmail.com">nicolajdeveloper@gmail.com</a></p>
+        </div>
+    </article>
+
+    <!-- ============================ ESPAÑOL ============================ -->
+    <article lang="es" data-lang="es" hidden>
+        <h1>Política de privacidad de Freezely</h1>
+        <p class="last-updated">Última actualización: 1 de diciembre de 2026</p>
+
+        <h2>Introducción</h2>
+        <p>Freezely es una app para saber qué tienes en el congelador y la nevera, planificar comidas y gestionar tu lista de la compra. Freezely está desarrollada por un desarrollador independiente, que es el responsable del tratamiento de los datos personales descritos en esta política. Aquí explicamos qué datos recopilamos, por qué, quién nos ayuda a tratarlos y qué derechos tienes.</p>
+
+        <div class="summary">
+            <p><strong>En resumen:</strong></p>
+            <ul>
+                <li>Solo recopilamos lo necesario para que la app funcione.</li>
+                <li>No mostramos anuncios, no te rastreamos en otras apps o sitios web y no vendemos tus datos.</li>
+                <li>Puedes pedirnos en cualquier momento ver, exportar o eliminar tus datos.</li>
+            </ul>
+        </div>
+
+        <h2>Información que recopilamos</h2>
+
+        <h3>Datos de la cuenta</h3>
+        <ul>
+            <li><strong>Correo electrónico:</strong> se usa para crear tu cuenta, iniciar sesión, restablecer tu contraseña y recibir invitaciones a hogares.</li>
+            <li><strong>Contraseña:</strong> nuestro proveedor de autenticación solo la guarda cifrada (hash). No podemos verla.</li>
+            <li><strong>ID de usuario:</strong> un identificador aleatorio que se crea automáticamente para tu cuenta.</li>
+        </ul>
+
+        <h3>Contenido que añades</h3>
+        <ul>
+            <li><strong>Inventario:</strong> productos de tu congelador y nevera, incluidos nombres, cantidades, unidades, fechas, cajones o compartimentos, etiquetas, notas y precios que introduces.</li>
+            <li><strong>Lista de la compra, planes de comidas y recetas:</strong> tu lista de la compra, comidas planificadas, recetas guardadas y enlaces de recetas.</li>
+            <li><strong>Hogares:</strong> nombres de hogares, miembros e invitaciones, incluido el correo electrónico de las personas que invitas.</li>
+            <li><strong>Historial de actividad:</strong> un registro de los productos añadidos, modificados, consumidos o desechados, visible para los miembros de tu hogar.</li>
+            <li><strong>Ajustes:</strong> por ejemplo, unidades personalizadas y ajustes del congelador.</li>
+        </ul>
+
+        <h3>Información del dispositivo</h3>
+        <p>Cuando abres la app con la sesión iniciada, registramos la plataforma (iOS o Android) y la versión del sistema operativo, el modelo del dispositivo (solo Android), la versión de la app, el idioma de la app y cuándo la abriste por última vez. Lo usamos para detectar y solucionar problemas y para decidir qué dispositivos y versiones admitir.</p>
+
+        <h3>Compras</h3>
+        <p>Si compras Freezely Pro, el pago lo gestiona la App Store de Apple o Google Play. Nunca recibimos los datos de tu tarjeta ni de pago. Recibimos el estado de tu suscripción a través de RevenueCat para poder activar las funciones Pro en todos tus dispositivos.</p>
+
+        <h3>Guardado solo en tu dispositivo</h3>
+        <p>Las preferencias como el idioma, el formato de fecha, la moneda y las notificaciones se guardan en tu dispositivo y no se nos envían.</p>
+
+        <h2>Cámara, fotos y funciones de IA</h2>
+        <ul>
+            <li><strong>Escaneo de códigos de barras:</strong> la cámara se usa en tu dispositivo para leer un código de barras. Solo el número del código se envía a Open Food Facts para buscar el nombre del producto. Ninguna imagen sale de tu dispositivo.</li>
+            <li><strong>Escaneo de tiques y recetas (Pro):</strong> las fotos que haces o eliges se envían a través de nuestro servidor a Groq, un proveedor de IA, para leer el texto y convertirlo en productos o en una receta. No guardamos estas fotos. Los tiques pueden incluir datos de la tienda o los últimos dígitos de una tarjeta de pago; solo usamos las líneas de productos.</li>
+            <li><strong>Recetas desde un enlace:</strong> cuando añades un enlace de receta, nuestro servidor descarga esa página web y envía su texto a Groq para extraer la receta.</li>
+            <li><strong>Sugerencias de recetas y planes de comidas:</strong> para sugerir recetas, enviamos a Groq los nombres de los productos de tu inventario, las opciones que eliges y el idioma de la app. No enviamos tu correo electrónico ni otros datos de la cuenta.</li>
+        </ul>
+        <p>El acceso a la cámara y las fotos solo se usa cuando inicias una de estas funciones, y puedes desactivarlo en cualquier momento en los ajustes de tu dispositivo.</p>
+
+        <h2>Notificaciones</h2>
+        <p>Los recordatorios de caducidad se programan localmente en tu dispositivo. No recopilamos tokens push y no se envían datos de notificaciones a ningún servidor.</p>
+
+        <h2>Face ID, Touch ID y huella dactilar</h2>
+        <p>Si activas el desbloqueo biométrico, la comprobación la realiza por completo el sistema operativo de tu dispositivo. Nunca recibimos ni guardamos datos biométricos.</p>
+
+        <h2>Cómo usamos tu información</h2>
+        <ul>
+            <li>Para ofrecer las funciones de la app y sincronizar tus datos entre tus dispositivos.</li>
+            <li>Para que puedas compartir el inventario, las listas de la compra y los planes de comidas con tu hogar.</li>
+            <li>Para ofrecer Freezely Pro a los suscriptores.</li>
+            <li>Para responder a solicitudes de soporte, detectar y corregir errores y mantener el servicio seguro.</li>
+        </ul>
+        <p>No usamos tus datos para publicidad ni para elaborar perfiles.</p>
+
+        <h2>Base jurídica (usuarios de la UE/EEE)</h2>
+        <ul>
+            <li><strong>Contrato:</strong> tratar tu cuenta, tu contenido y tus compras es necesario para ofrecerte la app que has decidido usar.</li>
+            <li><strong>Interés legítimo:</strong> la información del dispositivo se usa para que la app siga funcionando y sea segura.</li>
+            <li><strong>Consentimiento:</strong> el acceso a la cámara, las fotos y las notificaciones solo se usa después de que lo permitas, y puedes retirar ese permiso en los ajustes de tu dispositivo.</li>
+            <li><strong>Obligación legal:</strong> cuando la ley nos exige conservar o comunicar información.</li>
+        </ul>
+
+        <h2>Proveedores de servicios</h2>
+        <p>Usamos los siguientes proveedores para hacer funcionar Freezely. Solo tratan los datos en nuestro nombre y para los fines descritos arriba.</p>
+        <ul>
+            <li><strong>Supabase</strong> – base de datos, autenticación y funciones de servidor. Tus datos se almacenan en la UE (Irlanda). <a href="https://supabase.com/privacy">Política de privacidad</a></li>
+            <li><strong>Groq</strong> – procesamiento con IA para sugerencias de recetas, planes de comidas y escaneos (EE. UU.). <a href="https://groq.com/privacy-policy/">Política de privacidad</a></li>
+            <li><strong>RevenueCat</strong> – gestión de suscripciones (EE. UU.). <a href="https://www.revenuecat.com/privacy">Política de privacidad</a></li>
+            <li><strong>App Store de Apple y Google Play</strong> – distribución de la app y pagos. <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></li>
+            <li><strong>Expo</strong> – entrega de actualizaciones de la app; tu dispositivo contacta con los servidores de Expo para buscar actualizaciones. <a href="https://expo.dev/privacy">Política de privacidad</a></li>
+            <li><strong>Open Food Facts</strong> – búsqueda de productos por código de barras (solo se envía el número del código). <a href="https://world.openfoodfacts.org/privacy">Política de privacidad</a></li>
+        </ul>
+
+        <h2>Transferencias internacionales de datos</h2>
+        <p>Algunos proveedores tienen su sede en EE. UU. Cuando los datos se transfieren fuera de la UE/EEE, están protegidos por garantías adecuadas, como las cláusulas contractuales tipo de la UE o el Marco de Privacidad de Datos UE-EE. UU.</p>
+
+        <h2>Compartir datos</h2>
+        <p>No vendemos ni alquilamos tus datos personales. Solo los compartimos:</p>
+        <ul>
+            <li><strong>Con tu hogar:</strong> los miembros de un hogar que creas o al que te unes pueden ver su inventario, listas, planes de comidas y actividad.</li>
+            <li><strong>Con proveedores de servicios:</strong> como se indica arriba.</li>
+            <li><strong>Cuando la ley lo exige:</strong> o para proteger nuestros derechos y la seguridad de nuestros usuarios.</li>
+        </ul>
+
+        <h2>Almacenamiento y seguridad</h2>
+        <ul>
+            <li>Todos los datos se cifran durante la transmisión (HTTPS/TLS).</li>
+            <li>Las contraseñas se guardan cifradas (hash) y nunca en texto plano.</li>
+            <li>La seguridad a nivel de fila garantiza que solo puedas acceder a tus propios datos y a los compartidos con tu hogar.</li>
+        </ul>
+
+        <h2>Conservación de datos</h2>
+        <p>Conservamos tus datos mientras tu cuenta esté activa. Cuando se elimina tu cuenta, tus datos se borran de forma permanente en un plazo de 30 días. Las copias en las copias de seguridad se eliminan cuando estas se sobrescriben.</p>
+
+        <h2>Tus derechos</h2>
+        <p>Según el lugar donde vivas, tienes derecho a:</p>
+        <ul>
+            <li><strong>Acceder</strong> a los datos personales que tenemos sobre ti.</li>
+            <li><strong>Rectificar</strong> datos incorrectos; la mayoría puedes editarlos directamente en la app.</li>
+            <li><strong>Eliminar</strong> tus datos y tu cuenta: consulta <a href="freezely/delete-account.html">cómo eliminar tu cuenta</a>.</li>
+            <li><strong>Exportar</strong> tus datos en un formato portable.</li>
+            <li><strong>Oponerte a</strong> determinados tratamientos <strong>o limitarlos</strong>.</li>
+            <li><strong>Retirar tu consentimiento</strong> en cualquier momento, por ejemplo desactivando el acceso a la cámara o a las notificaciones.</li>
+            <li><strong>Presentar una reclamación</strong> ante una autoridad de protección de datos. En Dinamarca es el Datatilsynet (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>); en España, la AEPD (<a href="https://www.aepd.es">aepd.es</a>).</li>
+        </ul>
+        <p>Para ejercer cualquiera de estos derechos, escríbenos desde el correo electrónico asociado a tu cuenta.</p>
+
+        <h2>Privacidad de los menores</h2>
+        <p>Freezely no está dirigida a menores de 13 años. No recopilamos a sabiendas información de menores de 13 años. Si crees que un menor nos ha facilitado datos personales, contacta con nosotros y los eliminaremos.</p>
+
+        <h2>Cambios en esta política</h2>
+        <p>Podemos actualizar esta política de vez en cuando. Cambiaremos la fecha de «Última actualización» de arriba y, si los cambios son importantes, te avisaremos en la app.</p>
+
+        <div class="contact">
+            <h2>Contacto</h2>
+            <p>Si tienes preguntas sobre esta política o tus datos, contacta con nosotros:</p>
+            <p><strong>Correo electrónico:</strong> <a href="mailto:nicolajdeveloper@gmail.com">nicolajdeveloper@gmail.com</a></p>
+        </div>
+    </article>
+
+    <footer>© 2026 Freezely. All rights reserved.</footer>
+
+    <script>
+        (function () {
+            var SUPPORTED = ['en', 'da', 'de', 'fr', 'es'];
+            var TITLES = {
+                en: 'Privacy Policy - Freezely',
+                da: 'Privatlivspolitik - Freezely',
+                de: 'Datenschutzerklärung - Freezely',
+                fr: 'Politique de confidentialité - Freezely',
+                es: 'Política de privacidad - Freezely'
+            };
+
+            function pick() {
+                // ?lang=da or #da wins, then the browser language, then English.
+                var fromUrl = new URLSearchParams(location.search).get('lang') || location.hash.slice(1);
+                if (SUPPORTED.indexOf(fromUrl) !== -1) return fromUrl;
+                var langs = navigator.languages || [navigator.language || 'en'];
+                for (var i = 0; i < langs.length; i++) {
+                    var code = String(langs[i]).slice(0, 2).toLowerCase();
+                    if (SUPPORTED.indexOf(code) !== -1) return code;
+                }
+                return 'en';
+            }
+
+            function show(lang) {
+                document.querySelectorAll('article[data-lang]').forEach(function (el) {
+                    el.hidden = el.getAttribute('data-lang') !== lang;
+                });
+                document.querySelectorAll('.lang-switch button').forEach(function (btn) {
+                    btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
+                });
+                document.documentElement.lang = lang;
+                document.title = TITLES[lang];
+            }
+
+            document.querySelectorAll('.lang-switch button').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    var lang = btn.getAttribute('data-lang');
+                    show(lang);
+                    history.replaceState(null, '', '?lang=' + lang);
+                });
+            });
+
+            show(pick());
+        })();
+    </script>
 </body>
 </html>
